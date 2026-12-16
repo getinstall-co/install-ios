@@ -4,7 +4,7 @@ Pod::Spec.new do |spec|
   spec.summary = "iOS SDK for deferred deep links and event capture."
   spec.homepage = "https://getinstall.co"
   spec.license = { type: "Apache-2.0" }
-  spec.author = { "Install" => "sdk@getinstall.co" }
+  spec.author = { "Install" => "hello@getinstall.co" }
   spec.source = { git: "https://github.com/getinstall-co/install-ios.git", tag: spec.version.to_s }
   spec.swift_version = "5.9"
   spec.ios.deployment_target = "13.0"
