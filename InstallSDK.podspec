@@ -7,7 +7,7 @@ Pod::Spec.new do |spec|
   spec.author = { "Install" => "hello@getinstall.co" }
   spec.source = { git: "https://github.com/getinstall-co/install-ios.git", tag: spec.version.to_s }
   spec.swift_version = "5.9"
-  spec.ios.deployment_target = "13.0"
+  spec.ios.deployment_target = "15.0"
   spec.source_files = "Sources/**/*.swift"
   spec.resource_bundles = { "InstallSDK" => ["PrivacyInfo.xcprivacy"] }
   spec.frameworks = "AdSupport", "StoreKit", "AppTrackingTransparency"

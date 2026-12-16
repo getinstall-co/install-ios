@@ -2,7 +2,7 @@
 
 iOS SDK for [Install](https://getinstall.co). A link opens the app on the right screen, including after an App Store download, and records which campaign brought the install.
 
-Requirements: iOS 13 or later, Xcode 15 or later, Swift 5.9.
+Requirements: iOS 15 or later, Xcode 15 or later, Swift 5.9.
 
 ## Swift Package Manager
 

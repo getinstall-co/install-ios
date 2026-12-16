@@ -1,7 +1,10 @@
 import CommonCrypto
 import Foundation
-import InstallCore
 import Security
+
+#if !COCOAPODS
+import InstallCore
+#endif
 
 #if canImport(UIKit)
 import UIKit

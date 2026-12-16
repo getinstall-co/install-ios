@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "InstallSDK",
-    platforms: [.iOS(.v13), .macOS(.v12)],
+    platforms: [.iOS(.v15), .macOS(.v12)],
     products: [
         .library(name: "InstallCore", targets: ["InstallCore"]),
         .library(name: "InstallSDK", targets: ["InstallSDK"]),
